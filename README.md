@@ -1,4 +1,9 @@
-🩺 AI-Powered Healthcare Triage System
+
+
+# **🩺 AI-Powered Healthcare Triage System**
+
+
+
 📌 Overview
 This project implements a Healthcare Triage Console that uses Machine Learning and Natural Language Processing (NLP) to assess patient risk levels based on symptom descriptions and vital signs.
 The system simulates a real-world triage workflow, helping healthcare providers quickly identify High, Medium, or Low risk patients.
