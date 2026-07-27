@@ -9,39 +9,39 @@ This project implements a Healthcare Triage Console that uses Machine Learning a
 The system simulates a real-world triage workflow, helping healthcare providers quickly identify High, Medium, or Low risk patients.
 
 🚀 Features
-Synthetic Healthcare Dataset (1,200 records) with diseases, symptoms, vitals, and risk categories.
+1,Synthetic Healthcare Dataset (1,200 records) with diseases, symptoms, vitals, and risk categories.
 
-Text Preprocessing: TF-IDF vectorization, lemmatization, stopword removal.
+2.Text Preprocessing: TF-IDF vectorization, lemmatization, stopword removal.
 
-Clinical Feature Engineering: Age, Temperature, Oxygen saturation, Blood Pressure, Heart Rate, Diabetes history.
+3.Clinical Feature Engineering: Age, Temperature, Oxygen saturation, Blood Pressure, Heart Rate, Diabetes history.
 
-Class Balancing: SMOTE oversampling to handle imbalanced risk categories.
+4.Class Balancing: SMOTE oversampling to handle imbalanced risk categories.
 
-Machine Learning Models: Logistic Regression & Random Forest with Macro F1 = 1.0.
+5.Machine Learning Models: Logistic Regression & Random Forest with Macro F1 = 1.0.
 
-Interactive Triage Console UI: Patient intake form + automated risk read-out.
+6.Interactive Triage Console UI: Patient intake form + automated risk read-out.
 
 📊 Dataset
-Size: 1,200 records
+1.Size: 1,200 records
 
 Attributes:
 
-Symptoms (text)
+2.Symptoms (text)
 
-Disease (categorical)
+3.Disease (categorical)
 
-Risk (Low / Medium / High)
+4.Risk (Low / Medium / High)
 
-Age, Gender, Temperature, Oxygen, Blood Pressure, Heart Rate, Diabetes history
+5.Age, Gender, Temperature, Oxygen, Blood Pressure, Heart Rate, Diabetes history
 
 🛠️ Tech Stack
 Languages: Python
 
-Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, NLTK, WordCloud, Imbalanced-learn
+1.Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, NLTK, WordCloud, Imbalanced-learn
 
-ML Techniques: TF-IDF, Feature Engineering, SMOTE, Logistic Regression, Random Forest
+2.ML Techniques: TF-IDF, Feature Engineering, SMOTE, Logistic Regression, Random Forest
 
-Visualization: WordCloud, Distribution plots, Correlation matrix, Confusion matrix
+3.Visualization: WordCloud, Distribution plots, Correlation matrix, Confusion matrix
 
 
 📈 Results
@@ -51,17 +51,17 @@ Accuracy: 100% on test data
 
 Insights:
 
-Vitals strongly correlate with risk levels.
+1.Vitals strongly correlate with risk levels.
 
-Text-based symptom descriptions significantly improve predictive accuracy.
+2.Text-based symptom descriptions significantly improve predictive accuracy.
 
 🖼️ Visualizations
-Patient Risk Distribution
+1.Patient Risk Distribution
 
-Disease Distribution
+2.Disease Distribution
 
-Age, Temperature, Oxygen, Blood Pressure, Heart Rate Histograms
+3.Age, Temperature, Oxygen, Blood Pressure, Heart Rate Histograms
 
-Correlation Matrix
+4.Correlation Matrix
 
-WordCloud of Symptoms
+5.WordCloud of Symptoms
