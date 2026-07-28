@@ -65,3 +65,24 @@ Insights:
 4.Correlation Matrix
 
 5.WordCloud of Symptoms
+
+
+Screenshots of Visualisations:
+
+<img width="1437" height="562" alt="image" src="https://github.com/user-attachments/assets/3c44fccc-126e-4fc5-ad50-8756fb77cbaa" />
+
+<img width="837" height="492" alt="image" src="https://github.com/user-attachments/assets/a19314bd-1254-4d55-b1c1-751a5276792f" />
+
+<img width="725" height="491" alt="image" src="https://github.com/user-attachments/assets/91aa1811-d201-436f-ac1f-ca65073f4f57" />
+
+
+
+UI Dashboard:
+
+<img width="1835" height="862" alt="image" src="https://github.com/user-attachments/assets/ff03efe3-6ada-4cf7-b348-aad2b675eae6" />
+
+
+
+
+
+
